@@ -14,3 +14,20 @@
     * e.g. button
   * ...
 
+## How to Create One?
+```C++
+// Parent
+parent = new aura::Window(NULL);
+// ... init parent
+
+// Create Widget and init
+widget = new Widget();
+Widget::InitParams params(Widget::InitParams::TYPE_POPUP);
+params.ownership = views::Widget::InitParams::WIDGET_OWNS_NATIVE_WIDGET;
+params.parent = parent;
+widget->Init(params);
+
+// Use
+widget->CenterWindow(gfx::Size(100, 100));
+widget->CloseNow();
+```
