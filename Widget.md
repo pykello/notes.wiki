@@ -14,7 +14,7 @@
     * e.g. button
   * ...
 
-## How to Create One?
+## How to create one?
 ```C++
 // Parent
 parent = new aura::Window(NULL);
