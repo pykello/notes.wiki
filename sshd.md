@@ -8,3 +8,11 @@ When each log appears?
 
 - Uses `startup_pipes` array to track unauthenticated connections
 - Integrates with source IP limiting (srclimit) functionality
+
+We don't hit the following limit, but anyway:
+```c
+#define	MAX_LISTEN_SOCKS	16
+if (num_listen_socks >= MAX_LISTEN_SOCKS)
+	fatal("Too many listen sockets. "
+		"Enlarge MAX_LISTEN_SOCKS");
+```
