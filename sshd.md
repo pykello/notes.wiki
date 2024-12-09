@@ -9,6 +9,7 @@
 
 * Client receives `Exceeded MaxStartups\r\n`
 
+### Other notes
 
 - Uses `startup_pipes` array to track unauthenticated connections
 - Integrates with source IP limiting (srclimit) functionality
